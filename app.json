@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "NumberHunt",
+    "slug": "NumberHunt",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.jpeg",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "",
+        "foregroundImage": "./assets/logo.jpeg",
+        "backgroundImage": "./assets/logo.jpeg",
+        "monochromeImage": "./assets/logo.jpeg"
+      },
+      "package": "com.malar123.NumberHunt"
+    },
+    "web": {
+      "favicon": "./assets/logo.jpeg"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "2354425e-4ccf-40c9-95df-3984dd23e87f"
+      }
+    }
+  }
+}
